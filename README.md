@@ -4,7 +4,7 @@ Desenvolvedor back-end e full stack. Construo APIs, sistemas web e automações,
 
 ## 🎯 Objetivos profissionais
 
-- Atuar com **back-end em Node.js, TypeScript e Python**, também levando projetos até a interface com React e Next.js
+- Atuar com **back-end em Node.js, TypeScript e Python**, também levando projetos até a interface com Angular, React e Next.js
 - Trabalhar com **APIs, sistemas web, automação e comunicação em tempo real**
 - Evoluir em **containers, infraestrutura e CI/CD**, com atenção a testes e boas práticas
 
@@ -22,6 +22,7 @@ Desenvolvedor back-end e full stack. Construo APIs, sistemas web e automações,
 
 **Front-end**
 
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -30,6 +31,7 @@ Desenvolvedor back-end e full stack. Construo APIs, sistemas web e automações,
 
 **Dados e infraestrutura**
 
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
